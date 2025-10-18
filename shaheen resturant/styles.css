@@ -1,0 +1,20 @@
+.ul{
+    color: white;
+    position: fixed;
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    font-size: 27px;
+
+}
+.cloud1{
+    background-color: grey;
+    color: white;
+    width: 100%;
+    height: 30pc;
+    
+}
+.main{
+    background-color: whitesmoke;
+    
+}
